@@ -1,0 +1,15 @@
+# Python / Virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Chrome persistent login session (NEVER commit credentials/cookies)
+chrome_profile/
+
+# Debug artifacts
+debug_drawer.html
+
+# Unrelated local binary assets
+*.pdf
+*.png

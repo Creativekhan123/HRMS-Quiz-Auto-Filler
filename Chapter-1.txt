@@ -1,0 +1,407 @@
+Q1. Why is the weather monitoring project divided into three development stages?
+
+A. To increase the number of sensors
+B. To develop the system step by step
+C. To reduce the number of readings
+D. To avoid programming the controller
+
+Correct answer: B
+
+Q2. During which development stage are the sensor, LCD and servo connected to the ESP32?
+
+A. Online mode
+B. Wireless mode
+C. Offline mode
+D. Transmission mode
+
+Correct answer: C
+
+Q3. Which development stage mainly introduces the Internet of Things to the project?
+
+A. Online mode
+B. Offline mode
+C. Testing mode
+D. Assembly mode
+
+Correct answer: A
+
+Q4. Which combination completes the wireless mode of the weather monitoring station?
+
+A. Sensor, breadboard and battery
+B. Controller, cable and switch
+C. Display, keyboard and monitor
+D. Transmitter, receiver and IoT dashboard
+
+Correct answer: D
+
+Q5. What is the correct order of development stages in the weather monitoring project?
+
+A. Online, Offline, Wireless
+B. Offline, Online, Wireless
+C. Wireless, Online, Offline
+D. Offline, Wireless, Online
+
+Correct answer: B
+
+Q6. A student wants to test the connected hardware before setting up internet communication. Which stage should the student complete first?
+
+A. Wireless mode
+B. Online mode
+C. Offline mode
+D. Receiving mode
+
+Correct answer: C
+
+Q7. A weather station can already display readings locally. What should be introduced to move towards online mode?
+
+A. Internet connectivity
+B. Additional display screens
+C. Longer connecting wires
+D. Additional power switches
+
+Correct answer: A
+
+Q8. Which feature distinguishes the completed wireless setup from a basic offline setup?
+
+A. Reading data from sensors
+B. Processing weather information
+C. Displaying readings locally
+D. Sending data to a remote receiver
+
+Correct answer: D
+
+Q9. Why is it useful to test the offline setup before developing the wireless setup?
+
+A. To remove the need for receivers
+B. To identify hardware connection problems early
+C. To increase the internet connection speed
+D. To avoid using weather sensors
+
+Correct answer: B
+
+Q10. A school does not have internet access during a robotics session. Which task can students still perform?
+
+A. Access the online dashboard
+B. Send data to remote clients
+C. Test the sensor and LCD
+D. Receive data through the cloud
+
+Correct answer: C
+Topic B: Weather monitoring system architecture
+Reference: Page 3 · Figure 1.1 – Block diagram of WMSQ11. Which component is responsible for collecting weather information from the surroundings?
+
+A. LCD display
+B. Client node
+C. IoT dashboard
+D. Weather sensor
+
+Correct answer: D
+
+Q12. According to the block diagram, which component receives data directly from the weather sensor?
+
+A. Controller
+B. Receiver
+C. Dashboard
+D. LCD display
+
+Correct answer: A
+
+Q13. Which component allows users to view weather readings directly on the station?
+
+A. Weather sensor
+B. LCD display
+C. Transmitter
+D. Internet router
+
+Correct answer: B
+
+Q14. Which sequence correctly represents the local flow of weather data?
+
+A. Controller → Sensor → LCD
+B. LCD → Controller → Sensor
+C. Sensor → Controller → LCD
+D. Sensor → LCD → Controller
+
+Correct answer: C
+
+Q15. Which part of the system allows a station in another location to access weather information?
+
+A. Local display
+B. Servo motor
+C. Power supply
+D. Internet connection
+
+Correct answer: D
+
+Q16. In the weather monitoring system, what is the main purpose of a client node?
+
+A. To generate electrical power
+B. To measure weather locally
+C. To receive weather information
+D. To program the main controller
+
+Correct answer: C
+
+Q17. What would be the most likely result if the main controller stopped working?
+
+A. The display would become larger
+B. Weather data processing would stop
+C. Internet speed would increase
+D. Sensor accuracy would improve
+
+Correct answer: B
+
+Q18. The weather sensor is disconnected while the controller and LCD remain powered. What problem would occur?
+
+A. New weather readings would be unavailable
+B. The LCD would generate new readings
+C. The controller would measure weather independently
+D. The receiver would improve sensor accuracy
+
+Correct answer: A
+
+Q19. In the block diagram, which block is connected to the controller and provides access to real-time information?
+
+A. Internet
+B. LCD display
+C. Weather sensor
+D. Client node
+
+Correct answer: A
+
+Q20. What is the main purpose of the arrows in the weather monitoring station block diagram?
+
+A. To represent component dimensions
+B. To represent voltage requirements
+C. To represent physical distances
+D. To represent information flow
+
+Correct answer: D
+
+Topic C: Components and project prerequisites
+Reference: Page 4 · Prerequisites for the projectQ21. Which module acts as the main controller of the weather monitoring station?
+
+A. I2C module
+B. ESP32 module
+C. LCD module
+D. Receiver module
+
+Correct answer: B
+
+Q22. What does 16×2 indicate in the specification of the LCD?
+
+A. 16 rows and 2 columns
+B. 16 inputs and 2 outputs
+C. 16 sensors and 2 controllers
+D. 16 characters across 2 rows
+
+Correct answer: D
+
+Q23. Which communication module is mentioned along with the LCD in the project prerequisites?
+
+A. GPS module
+B. GSM module
+C. I2C module
+D. RFID module
+
+Correct answer: C
+
+Q24. Which programming language is used to develop the weather monitoring station program?
+
+A. C++ / Embedded C
+B. HTML / CSS
+C. Python / Java
+D. SQL / PHP
+
+Correct answer: A
+
+Q25. Which software is used to write the program for the ESP32 in this project?
+
+A. Microsoft Excel
+B. Google Chrome
+C. Arduino IDE
+D. Adobe Photoshop
+
+Correct answer: C
+
+Q26. Which platform is used as the online dashboard for the weather monitoring station?
+
+A. Arduino IDE
+B. Adafruit IO
+C. Tinkercad
+D. Scratch
+
+Correct answer: B
+
+Q27. Which pair consists entirely of physical hardware components?
+
+A. ESP32 and LCD
+B. Arduino IDE and LCD
+C. ESP32 and Adafruit IO
+D. Embedded C and ESP32
+
+Correct answer: A
+
+Q28. What is the difference between C++ and Arduino IDE in this project?
+
+A. Both are weather sensors
+B. Both are online dashboards
+C. C++ is hardware, and Arduino IDE is software
+D. C++ is a language, and Arduino IDE is a development tool
+
+Correct answer: D
+
+Q29. A student wants the station to display information locally and online. Which combination is required?
+
+A. Weather sensor and servo
+B. Arduino IDE and Embedded C
+C. LCD and Adafruit IO
+D. Transmitter and power switch
+
+Correct answer: C
+
+Q30. Which component mentioned in offline mode is used to produce controlled mechanical movement?
+
+A. LCD
+B. Servo
+C. Sensor
+D. ESP32
+
+Correct answer: B
+
+Q31. A student has Arduino IDE installed but does not know how to write the project program. Which skill should the student develop?
+
+A. Embedded C programming
+B. Spreadsheet data entry
+C. Digital image editing
+D. Web page designing
+
+Correct answer: A
+
+Q32. Why should students understand the purpose of each component before assembling the weather monitoring station?
+
+A. To avoid collecting weather information
+B. To replace all the electronic components
+C. To eliminate the need for programming
+D. To select and connect components correctly
+
+Correct answer: D
+
+Topic D: Weather monitoring balloons
+Reference: Page 5 · Did You Know?Q33. According to the textbook, how frequently are weather monitoring balloons launched each day?
+
+A. Once a day
+B. Three times a day
+C. Twice a day
+D. Four times a day
+
+Correct answer: C
+
+Q34. Why are weather monitoring balloons launched from different parts of the world?
+
+A. To collect weather information from different regions
+B. To improve the speed of computer networks
+C. To increase the power of weather stations
+D. To reduce the number of weather observations
+
+Correct answer: A
+
+Q35. What equipment allows a weather monitoring balloon to collect environmental information?
+
+A. Display screens
+B. Servo motors
+C. Control switches
+D. Weather sensors
+
+Correct answer: D
+
+Q36. Where is the information collected by weather monitoring balloons relayed?
+
+A. Television stations
+B. Weather stations
+C. Railway stations
+D. Charging stations
+
+Correct answer: B
+
+Q37. If a location launches two weather monitoring balloons every day, how many balloons will it launch in one week?
+
+A. 7 balloons
+B. 10 balloons
+C. 12 balloons
+D. 14 balloons
+
+Correct answer: D
+
+Q38. What is an advantage of using a weather monitoring balloon instead of keeping a sensor at ground level?
+
+A. It removes the need for sensors
+B. It prevents changes in weather
+C. It collects data at different heights
+D. It eliminates the need for communication
+
+Correct answer: C
+
+Topic E: Practical applications and logical thinking
+Reference: Pages 3–5 · Application of project conceptsQ39. The weather readings appear correctly on the LCD, but the online dashboard is not updating. Which part of the system should be checked first?
+
+A. Internet communication
+B. Sensor measurement range
+C. LCD character size
+D. Servo mounting position
+
+Correct answer: A
+
+Q40. Two students are testing a weather station. One observes the local LCD, while the other monitors the online dashboard. What are they checking?
+
+A. The power consumption of the station
+B. The consistency of displayed weather data
+C. The physical dimensions of the station
+D. The movement of the servo motor
+
+Correct answer: B
+
+Q41. A transmitter is sending weather data successfully, but a particular remote station cannot receive it. Which device should be investigated first at the remote station?
+
+A. Weather sensor
+B. Servo motor
+C. Receiver
+D. Transmitter
+
+Correct answer: C
+
+Q42. A school wants to collect weather information from its playground and make it available to students in another building. Which system is most suitable?
+
+A. A network-connected weather station
+B. A standalone digital display
+C. A manually operated servo motor
+D. A controller without a sensor
+
+Correct answer: A
+
+Q43. The weather station displays readings, but they remain unchanged even when the surrounding weather conditions change. What should be investigated?
+
+A. The dimensions of the display
+B. The appearance of the dashboard
+C. The name of the development software
+D. The sensor and data update process
+
+Correct answer: D
+
+Q44. A team successfully establishes internet communication before testing whether its sensor produces correct readings. What is the main risk?
+
+A. The LCD may display fewer characters
+B. Incorrect readings may be transmitted online
+C. The receiver may require fewer connections
+D. The servo may consume less power
+
+Correct answer: B
+
+Q45. Which observation best confirms that the complete weather monitoring system is working successfully?
+
+A. Live readings appear locally and remotely
+B. The controller receives electrical power
+C. The program opens in Arduino IDE
+D. The dashboard opens in a browser
+
+Correct answer: A
