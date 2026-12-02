@@ -10,6 +10,11 @@ chrome_profile/
 # Debug artifacts
 debug_drawer.html
 
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
 # Unrelated local binary assets
 *.pdf
 *.png

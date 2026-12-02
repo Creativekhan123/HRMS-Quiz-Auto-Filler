@@ -58,6 +58,17 @@ python app.py
    - Click **3. Start Full Auto-Fill** (use **Pause/Resume**, **Stop**, or **Start from Q#** anytime).
 4. **Safety Guarantee:** The tool **never** clicks the **Create** button automatically.
 
+## Building a Standalone Windows `.exe`
+
+To package the desktop app as a single standalone `.exe` (no Python or `pip` required on target Windows PCs — only Google Chrome):
+
+```powershell
+.\.venv\Scripts\pip.exe install pyinstaller
+.\.venv\Scripts\pyinstaller.exe --noconfirm --clean --onefile --windowed --name "HRMS-Quiz-Auto-Filler" --collect-all customtkinter --collect-all darkdetect --collect-data selenium --collect-binaries selenium --collect-data certifi --hidden-import webdriver_manager.chrome app.py
+```
+
+The standalone executable is created at `dist\HRMS-Quiz-Auto-Filler.exe`. You can copy and share that single `.exe` file directly. When run, it stores `chrome_profile/` and `debug_drawer.html` in the same folder as the `.exe`.
+
 ## Troubleshooting
 
 - **`ModuleNotFoundError: No module named 'tkinter'`:** Run using `.\.venv\Scripts\python.exe app.py` instead of PlatformIO's embedded `python`.

@@ -3,11 +3,15 @@
 from __future__ import annotations
 
 import datetime
+import os
+import sys
 import threading
 import tkinter as tk
 from pathlib import Path
 from tkinter import filedialog, messagebox
 from typing import Any
+
+os.environ.setdefault("WDM_LOG", "0")
 
 import customtkinter as ctk
 
@@ -143,12 +147,19 @@ class ReviewGateDialog(ctk.CTkToplevel):
         self._on_decision(should_continue)
 
 
+def _get_app_dir() -> Path:
+    """Return the folder containing the .exe (when frozen) or app.py (when run from source)."""
+    if getattr(sys, "frozen", False):
+        return Path(sys.executable).resolve().parent
+    return Path(__file__).resolve().parent
+
+
 class HRMSQuizApp(ctk.CTk):
     """Main desktop GUI for parsing MCQ banks and automating HRMS Quiz creation."""
 
     def __init__(self, workspace_dir: Path | None = None) -> None:
         super().__init__()
-        self.workspace_dir = workspace_dir or Path(__file__).resolve().parent
+        self.workspace_dir = workspace_dir or _get_app_dir()
 
         ctk.set_appearance_mode("System")
         ctk.set_default_color_theme("blue")
